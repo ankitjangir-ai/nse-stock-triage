@@ -1,135 +1,135 @@
-﻿Date,Company Name,Reason for Removal,Correct,Addition,Removal,Kept in Primary,Property
-"October 19, 2026",ETERNAL,,Yes,Yes,No,No,
-"October 19, 2026",GROWW,,Yes,Yes,No,No,
-"October 19, 2026",MRPL,,Yes,Yes,No,No,
-"October 19, 2026",PWL,,Yes,Yes,No,No,
-"October 19, 2026",IFCI,Indicator,Yes,No,Yes,No,
-"October 19, 2026",INDUSTOWER,ATR,Yes,No,Yes,No,
-"October 19, 2026",KFINTECH,LIQ,Yes,No,Yes,No,
-"October 19, 2026",NAUKRI,LIQ,Yes,No,Yes,No,
-"October 19, 2026",TDPOWERSYS,Indicator,Yes,No,Yes,No,
-"October 19, 2026",WELCORP,LIQ,Yes,No,Yes,No,
-"October 21, 2026",COFORGE,LIQ,Yes,No,Yes,No,
-"October 21, 2026",ETERNAL,Event,Yes,No,Yes,No,
-"October 21, 2026",LLOYDSENGG,LIQ,Yes,No,Yes,No,
-"October 21, 2026",MRPL,Event,Yes,No,Yes,No,
-"October 21, 2026",PCJEWELLER,Event,Yes,No,Yes,No,
-"October 21, 2026",PWL,LIQ,Yes,No,Yes,No,
-"October 21, 2026",INDUSTOWER,,Yes,Yes,No,No,
-"October 23, 2026",ZYDUSLIFE,,Yes,Yes,No,No,
-"October 23, 2026",GROWW,Indicator,Yes,No,Yes,No,
-"October 26, 2026",CUPID,Indicator,Yes,No,Yes,No,
-"October 26, 2026",INDUSTOWER,Event,Yes,No,Yes,No,
-"October 26, 2026",MEESHO,Indicator,Yes,No,Yes,No,
-"October 26, 2026",ZYDUS,Indicator,Yes,No,Yes,No,
-"October 26, 2026",ETERNAL,,Yes,Yes,No,No,
-"October 26, 2026",PCJEWELLER,,Yes,Yes,No,No,
-"October 27, 2026",CUPID,,Yes,Yes,No,No,
-"October 27, 2026",MRPL,,Yes,Yes,No,No,
-"October 27, 2026",TDPOWERSYS,,Yes,Yes,No,No,
-"October 27, 2026"," ZYDUSLIFE",,Yes,Yes,No,No,
-"October 28, 2026",TDPOWERSYS,Indicator,Yes,No,Yes,No,
-"October 28, 2026",KAYNES,,Yes,Yes,No,No,
-"October 28, 2026",OLAELEC,,Yes,Yes,No,No,
-"October 29, 2026",KAYNES,Indicator,Yes,No,Yes,No,
-"October 29, 2026",COFORGE,,Yes,Yes,No,No,
-"October 29, 2026",GROWW,,Yes,Yes,No,No,
-"October 29, 2026",PWL,,Yes,Yes,No,No,
-"October 29, 2026",TDPOWERSYS,,Yes,Yes,No,No,
-"November 2, 2026",ATHERENERG,,Yes,Yes,No,No,
-"November 2, 2026",MEESHO,,Yes,Yes,No,No,
-"November 2, 2026",ZYDUSLIFE,,No,Yes,No,No,52 week high but still recommended to add
-"November 2, 2026",ETERNAL,52 Week High,Yes,No,Yes,No,
-"November 2, 2026",OLAELEC,Indicator,Yes,No,Yes,No,
-"November 2, 2026",PWL,LIQ,Yes,No,Yes,No,
-"November 23, 2026",DELHIVERY,,Yes,Yes,No,No,
-"November 23, 2026",ETERNAL,,Yes,Yes,No,No,
-"November 23, 2026",HYUNDAI,,Yes,Yes,No,No,
-"November 23, 2026",IDFCFIRSTB,,Yes,Yes,No,No,
-"November 23, 2026",KFINTECH,,No,Yes,No,No,avg volume was less than 20k being around 10k but was still counted in Addition
-"November 23, 2026",M&M,,Yes,Yes,No,No,
-"November 23, 2026",PAYTM,,Yes,Yes,No,No,
-"November 23, 2026",PWL,,Yes,Yes,No,No,
-"November 23, 2026",TVSMOTOR,,No,Yes,No,No,"52 week high was under 2% but was in Addition list "
-"November 23, 2026",YESBANK,,Yes,Yes,No,No,
-"November 23, 2026",COFORGE,52 Week High,Yes,No,Yes,No,
-"November 23, 2026",MEESHO,52 Week High,Yes,No,Yes,No,
-"November 23, 2026",MRPL,LIQ,Yes,No,Yes,No,
-"November 23, 2026",PCJEWELLER,Indicator,Yes,No,Yes,No,
-"November 23, 2026",TDPOWERSYS,Indicator,Yes,No,Yes,No,
-"November 24, 2026",DIACABS,,Yes,Yes,No,No,
-"November 24, 2026",POLICYBZR,,Yes,Yes,No,No,
-"November 24, 2026",ZEEL,,Yes,Yes,No,No,
-"November 24, 2026",PAYTM,Indicator,Yes,No,Yes,No,
-"November 24, 2026",TVSMOTOR,Indicator,No,No,Yes,No,"avg volume is less than 20k around 10k but still it is in additio list "
-"November 24, 2026",YESBANK,Indicator,Yes,No,Yes,No,
-"November 26, 2026",LODHA,,Yes,Yes,No,No,
-"November 26, 2026",PAYTM,,Yes,Yes,No,No,
-"November 26, 2026",PCJEWELLER,,Yes,Yes,No,No,
-"November 26, 2026",YESBANK,,Yes,Yes,No,No,
-"November 26, 2026",DIACABS,Indicator,Yes,No,Yes,No,
-"November 26, 2026",ETERNAL,52 Week High,Yes,No,Yes,No,
-"November 26, 2026",HYUNDAI,LIQ,Yes,No,Yes,No,
-"November 26, 2026",ZEEL,Indicator,Yes,No,Yes,No,
-"November 26, 2026",LODHA DEVELOPERS,LIQ,No,No,No,Yes,was not removed of primary watchlsit despted having less than 20k volume that too very less than 20k
-"November 26, 2026",KFINTECH,LIQ,No,No,No,Yes,was not removed of primary watchlsit despted having less than 20k volume that too very less than 20k
-"November 27, 2026",KFINTECH,,Yes,Yes,No,No,
-"November 27, 2026",MEESHO,,Yes,Yes,No,No,
-"November 27, 2026",WOCKPHARMA,,Yes,Yes,No,No,
-"November 27, 2026",ZYDUSLIFE,,Yes,Yes,No,No,
-"November 27, 2026",DELHIVERY,LIQ,Yes,No,Yes,No,
-"November 27, 2026",M&M,ATR,Yes,No,Yes,No,
-"November 27, 2026",PWL,LIQ,Yes,No,Yes,No,
-"November 27, 2026",YESBANK,Indicator,Yes,No,Yes,No,
-"November 27, 2026",CUPID,LIQ,No,No,No,Yes,kept despite of low avg volume
-"November 27, 2026",PBFintech,LIQ,No,No,No,Yes,kept despite of low avg volume
-"November 30, 2026",COFORGE,,Yes,Yes,No,No,
-"November 30, 2026",DELHIVERY,,Yes,Yes,No,No,
-"November 30, 2026",EMMVEE,,Yes,Yes,No,No,
-"November 30, 2026",HINDZINC,,Yes,Yes,No,No,
-"November 30, 2026",PWL,,Yes,Yes,No,No,
-"November 30, 2026",WELCORP,,Yes,Yes,No,No,
-"November 30, 2026",YESBANK,,Yes,Yes,No,No,
-"November 30, 2026",CUPID,52 Week High,Yes,No,Yes,No,
-"November 30, 2026",WOCKPHARMA,LIQ,Yes,No,Yes,No,
-"November 30, 2026",ZYDUSLIFE,Indicator,Yes,No,Yes,No,
-"November 30, 2026",ATHERENERG,LIQ,No,No,No,Yes,
-"November 30, 2026",KFINTECH,LIQ,No,No,No,Yes,
-"November 30, 2026",GROWW,,Yes,No,No,Yes,
-"November 30, 2026",IDFCFIRSTBANK,,Yes,No,No,Yes,
-"November 30, 2026",KFINTECH,,Yes,No,No,Yes,
-"November 30, 2026",LODHADEVELOPERS,,Yes,No,No,Yes,
-"November 30, 2026",MEESHO,,Yes,No,No,Yes,
-"November 30, 2026",PAYTM,,Yes,No,No,Yes,
-"November 30, 2026",PB FINTECH,,Yes,No,No,Yes,
-"November 30, 2026",PC JEWELLER,,Yes,No,No,Yes,
-"December 1, 2026",BAJAJFINSV,,Yes,Yes,No,No,
-"December 1, 2026",CUPID,,No,Yes,No,Yes,"kept despite after 52 week high "
-"December 1, 2026",GVT&D,,Yes,Yes,No,No,
-"December 1, 2026",NAUKRI,,Yes,Yes,No,No,
-"December 1, 2026",PARAS,,Yes,Yes,No,No,
-"December 1, 2026",PINELABS,,Yes,Yes,No,No,
-"December 1, 2026",SYRMA,,Yes,Yes,No,No,
-"December 1, 2026",TDPOWERSYS,,Yes,Yes,No,No,
-"December 1, 2026",IDFCFIRSTB,52 Week High,Yes,No,Yes,No,
-"December 1, 2026",MEESHO,52 Week High,Yes,No,Yes,No,
-"December 2, 2026",M&M,,Yes,Yes,No,No,
-"December 2, 2026",MEESHO,,Yes,Yes,No,No,
-"December 2, 2026",SWIGGY,,Yes,Yes,No,No,
-"December 2, 2026",TVSMOTOR,,Yes,Yes,No,No,
-"December 2, 2026",BAJAJFINSV,"Indicator, LIQ",Yes,No,Yes,No,
-"December 2, 2026",DELHIVERY,LIQ,Yes,No,Yes,No,
-"December 2, 2026",GVT&D,LIQ,Yes,No,Yes,No,
-"December 2, 2026",NAUKRI,LIQ,Yes,No,Yes,No,
-"December 2, 2026",PARAS,LIQ,Yes,No,Yes,No,
-"December 2, 2026",PCJEWELLER,Indicator,Yes,No,Yes,No,
-"December 2, 2026",SYRMA,LIQ,Yes,No,Yes,No,
-"December 2, 2026",WELCORP,LIQ,Yes,No,Yes,No,
-"December 2, 2026",YESBANK,Indicator,Yes,No,Yes,No,
-"December 3, 2026",DELHIVERY,,Yes,Yes,No,No,
-"December 3, 2026",IDFCFIRSTB,,Yes,Yes,No,No,
-"December 3, 2026",PAYTM,Indicator,Yes,No,Yes,No,
-"December 3, 2026",TVSMOTOR,LIQ,Yes,No,Yes,No,
-"December 4, 2026",GROWW,52 Week High,Yes,No,Yes,No,
-"December 4, 2026",SWIGGY,Event,No,No,Yes,No,
-"December 4, 2026",COFORGE,LIQ,No,No,No,Yes,
+﻿Date,Company Name,Reason for Removal,Correct,Addition,Removal,Kept in Primary
+"October 19, 2026",ETERNAL,,Yes,Yes,No,No
+"October 19, 2026",GROWW,,Yes,Yes,No,No
+"October 19, 2026",MRPL,,Yes,Yes,No,No
+"October 19, 2026",PWL,,Yes,Yes,No,No
+"October 19, 2026",IFCI,Indicator,Yes,No,Yes,No
+"October 19, 2026",INDUSTOWER,ATR,Yes,No,Yes,No
+"October 19, 2026",KFINTECH,LIQ,Yes,No,Yes,No
+"October 19, 2026",NAUKRI,LIQ,Yes,No,Yes,No
+"October 19, 2026",TDPOWERSYS,Indicator,Yes,No,Yes,No
+"October 19, 2026",WELCORP,LIQ,Yes,No,Yes,No
+"October 21, 2026",COFORGE,LIQ,Yes,No,Yes,No
+"October 21, 2026",ETERNAL,Event,Yes,No,Yes,No
+"October 21, 2026",LLOYDSENGG,LIQ,Yes,No,Yes,No
+"October 21, 2026",MRPL,Event,Yes,No,Yes,No
+"October 21, 2026",PCJEWELLER,Event,Yes,No,Yes,No
+"October 21, 2026",PWL,LIQ,Yes,No,Yes,No
+"October 21, 2026",INDUSTOWER,,Yes,Yes,No,No
+"October 23, 2026",ZYDUSLIFE,,Yes,Yes,No,No
+"October 23, 2026",GROWW,Indicator,Yes,No,Yes,No
+"October 26, 2026",CUPID,Indicator,Yes,No,Yes,No
+"October 26, 2026",INDUSTOWER,Event,Yes,No,Yes,No
+"October 26, 2026",MEESHO,Indicator,Yes,No,Yes,No
+"October 26, 2026",ZYDUS,Indicator,Yes,No,Yes,No
+"October 26, 2026",ETERNAL,,Yes,Yes,No,No
+"October 26, 2026",PCJEWELLER,,Yes,Yes,No,No
+"October 27, 2026",CUPID,,Yes,Yes,No,No
+"October 27, 2026",MRPL,,Yes,Yes,No,No
+"October 27, 2026",TDPOWERSYS,,Yes,Yes,No,No
+"October 27, 2026", ZYDUSLIFE,,Yes,Yes,No,No
+"October 28, 2026",TDPOWERSYS,Indicator,Yes,No,Yes,No
+"October 28, 2026",KAYNES,,Yes,Yes,No,No
+"October 28, 2026",OLAELEC,,Yes,Yes,No,No
+"October 29, 2026",KAYNES,Indicator,Yes,No,Yes,No
+"October 29, 2026",COFORGE,,Yes,Yes,No,No
+"October 29, 2026",GROWW,,Yes,Yes,No,No
+"October 29, 2026",PWL,,Yes,Yes,No,No
+"October 29, 2026",TDPOWERSYS,,Yes,Yes,No,No
+"November 2, 2026",ATHERENERG,,Yes,Yes,No,No
+"November 2, 2026",MEESHO,,Yes,Yes,No,No
+"November 2, 2026",ZYDUSLIFE,,No,Yes,No,No
+"November 2, 2026",ETERNAL,52 Week High,Yes,No,Yes,No
+"November 2, 2026",OLAELEC,Indicator,Yes,No,Yes,No
+"November 2, 2026",PWL,LIQ,Yes,No,Yes,No
+"November 23, 2026",DELHIVERY,,Yes,Yes,No,No
+"November 23, 2026",ETERNAL,,Yes,Yes,No,No
+"November 23, 2026",HYUNDAI,,Yes,Yes,No,No
+"November 23, 2026",IDFCFIRSTB,,Yes,Yes,No,No
+"November 23, 2026",KFINTECH,,No,Yes,No,No
+"November 23, 2026",M&M,,Yes,Yes,No,No
+"November 23, 2026",PAYTM,,Yes,Yes,No,No
+"November 23, 2026",PWL,,Yes,Yes,No,No
+"November 23, 2026",TVSMOTOR,,No,Yes,No,No
+"November 23, 2026",YESBANK,,Yes,Yes,No,No
+"November 23, 2026",COFORGE,52 Week High,Yes,No,Yes,No
+"November 23, 2026",MEESHO,52 Week High,Yes,No,Yes,No
+"November 23, 2026",MRPL,LIQ,Yes,No,Yes,No
+"November 23, 2026",PCJEWELLER,Indicator,Yes,No,Yes,No
+"November 23, 2026",TDPOWERSYS,Indicator,Yes,No,Yes,No
+"November 24, 2026",DIACABS,,Yes,Yes,No,No
+"November 24, 2026",POLICYBZR,,Yes,Yes,No,No
+"November 24, 2026",ZEEL,,Yes,Yes,No,No
+"November 24, 2026",PAYTM,Indicator,Yes,No,Yes,No
+"November 24, 2026",TVSMOTOR,Indicator,No,No,Yes,No
+"November 24, 2026",YESBANK,Indicator,Yes,No,Yes,No
+"November 26, 2026",LODHA,,Yes,Yes,No,No
+"November 26, 2026",PAYTM,,Yes,Yes,No,No
+"November 26, 2026",PCJEWELLER,,Yes,Yes,No,No
+"November 26, 2026",YESBANK,,Yes,Yes,No,No
+"November 26, 2026",DIACABS,Indicator,Yes,No,Yes,No
+"November 26, 2026",ETERNAL,52 Week High,Yes,No,Yes,No
+"November 26, 2026",HYUNDAI,LIQ,Yes,No,Yes,No
+"November 26, 2026",ZEEL,Indicator,Yes,No,Yes,No
+"November 26, 2026",LODHA DEVELOPERS,LIQ,No,No,No,Yes
+"November 26, 2026",KFINTECH,LIQ,No,No,No,Yes
+"November 27, 2026",KFINTECH,,Yes,Yes,No,No
+"November 27, 2026",MEESHO,,Yes,Yes,No,No
+"November 27, 2026",WOCKPHARMA,,Yes,Yes,No,No
+"November 27, 2026",ZYDUSLIFE,,Yes,Yes,No,No
+"November 27, 2026",DELHIVERY,LIQ,Yes,No,Yes,No
+"November 27, 2026",M&M,ATR,Yes,No,Yes,No
+"November 27, 2026",PWL,LIQ,Yes,No,Yes,No
+"November 27, 2026",YESBANK,Indicator,Yes,No,Yes,No
+"November 27, 2026",CUPID,LIQ,No,No,No,Yes
+"November 27, 2026",PBFintech,LIQ,No,No,No,Yes
+"November 30, 2026",COFORGE,,Yes,Yes,No,No
+"November 30, 2026",DELHIVERY,,Yes,Yes,No,No
+"November 30, 2026",EMMVEE,,Yes,Yes,No,No
+"November 30, 2026",HINDZINC,,Yes,Yes,No,No
+"November 30, 2026",PWL,,Yes,Yes,No,No
+"November 30, 2026",WELCORP,,Yes,Yes,No,No
+"November 30, 2026",YESBANK,,Yes,Yes,No,No
+"November 30, 2026",CUPID,52 Week High,Yes,No,Yes,No
+"November 30, 2026",WOCKPHARMA,LIQ,Yes,No,Yes,No
+"November 30, 2026",ZYDUSLIFE,Indicator,Yes,No,Yes,No
+"November 30, 2026",ATHERENERG,LIQ,No,No,No,Yes
+"November 30, 2026",KFINTECH,LIQ,No,No,No,Yes
+"November 30, 2026",GROWW,,Yes,No,No,Yes
+"November 30, 2026",IDFCFIRSTBANK,,Yes,No,No,Yes
+"November 30, 2026",KFINTECH,,Yes,No,No,Yes
+"November 30, 2026",LODHADEVELOPERS,,Yes,No,No,Yes
+"November 30, 2026",MEESHO,,Yes,No,No,Yes
+"November 30, 2026",PAYTM,,Yes,No,No,Yes
+"November 30, 2026",PB FINTECH,,Yes,No,No,Yes
+"November 30, 2026",PC JEWELLER,,Yes,No,No,Yes
+"December 1, 2026",BAJAJFINSV,,Yes,Yes,No,No
+"December 1, 2026",CUPID,,No,Yes,No,Yes
+"December 1, 2026",GVT&D,,Yes,Yes,No,No
+"December 1, 2026",NAUKRI,,Yes,Yes,No,No
+"December 1, 2026",PARAS,,Yes,Yes,No,No
+"December 1, 2026",PINELABS,,Yes,Yes,No,No
+"December 1, 2026",SYRMA,,Yes,Yes,No,No
+"December 1, 2026",TDPOWERSYS,,Yes,Yes,No,No
+"December 1, 2026",IDFCFIRSTB,52 Week High,Yes,No,Yes,No
+"December 1, 2026",MEESHO,52 Week High,Yes,No,Yes,No
+"December 2, 2026",M&M,,Yes,Yes,No,No
+"December 2, 2026",MEESHO,,Yes,Yes,No,No
+"December 2, 2026",SWIGGY,,Yes,Yes,No,No
+"December 2, 2026",TVSMOTOR,,Yes,Yes,No,No
+"December 2, 2026",BAJAJFINSV,"Indicator, LIQ",Yes,No,Yes,No
+"December 2, 2026",DELHIVERY,LIQ,Yes,No,Yes,No
+"December 2, 2026",GVT&D,LIQ,Yes,No,Yes,No
+"December 2, 2026",NAUKRI,LIQ,Yes,No,Yes,No
+"December 2, 2026",PARAS,LIQ,Yes,No,Yes,No
+"December 2, 2026",PCJEWELLER,Indicator,Yes,No,Yes,No
+"December 2, 2026",SYRMA,LIQ,Yes,No,Yes,No
+"December 2, 2026",WELCORP,LIQ,Yes,No,Yes,No
+"December 2, 2026",YESBANK,Indicator,Yes,No,Yes,No
+"December 3, 2026",DELHIVERY,,Yes,Yes,No,No
+"December 3, 2026",IDFCFIRSTB,,Yes,Yes,No,No
+"December 3, 2026",PAYTM,Indicator,Yes,No,Yes,No
+"December 3, 2026",TVSMOTOR,LIQ,Yes,No,Yes,No
+"December 4, 2026",GROWW,52 Week High,Yes,No,Yes,No
+"December 4, 2026",SWIGGY,Event,No,No,Yes,No
+"December 4, 2026",COFORGE,LIQ,No,No,No,Yes

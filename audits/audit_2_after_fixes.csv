@@ -1,89 +1,89 @@
-﻿Date,Company Name,Reason for Removal,Correct,Addition,Removal,Kept in Primary,Property
-"December 7, 2026",GROWW,52 Week High,Yes,No,Yes,No,
-"December 7, 2026",KFINTECH,LIQ,Yes,No,Yes,No,
-"December 7, 2026",COFORGE,,Yes,No,No,Yes,
-"December 7, 2026",CUPID,52 Week High,No,No,No,Yes,
-"December 7, 2026",IDFCFIRSTB,,Yes,No,No,Yes,
-"December 7, 2026",LLOYDSENGG,,Yes,No,No,Yes,
-"December 7, 2026",MEESHO,,Yes,No,No,Yes,
-"December 7, 2026",OLAELEC,,Yes,No,No,Yes,
-"December 7, 2026",PAYTM,,Yes,No,No,Yes,
-"December 7, 2026",PBFINTECH,,Yes,No,No,Yes,
-"December 7, 2026",PCJEWELLER,,Yes,No,No,Yes,
-"December 7, 2026",PINELABS,,Yes,No,No,Yes,
-"December 7, 2026",TDPOWERSYS,,Yes,No,No,Yes,
-"December 8, 2026",COFORGE,52 Week High,Yes,No,Yes,No,
-"December 8, 2026",LLOYDSENGG,LIQ,Yes,No,Yes,No,
-"December 8, 2026",MEESHO,52 Week High,Yes,No,Yes,No,
-"December 8, 2026",OLAELEC,Indicator,Yes,No,Yes,No,
-"December 8, 2026",PAYTM,Indicator,Yes,No,Yes,No,
-"December 8, 2026",CUPID,52 Week High,No,No,No,Yes,
-"December 8, 2026",DELHIVERY,,Yes,Yes,No,No,
-"December 8, 2026",GROWW,,Yes,Yes,No,No,
-"December 8, 2026",HINDZINC,,Yes,Yes,No,No,
-"December 8, 2026",IDFCFIRSTB,,Yes,No,No,Yes,
-"December 8, 2026",PARAS,,Yes,Yes,No,No,
-"December 8, 2026",PCJEWELLER,,Yes,No,No,Yes,
-"December 8, 2026",PINELABS,,Yes,No,No,Yes,
-"December 8, 2026",POLICYBZR,LIQ,No,No,No,Yes,kept despite having less than 20k volume
-"December 8, 2026",SYRMA,,Yes,Yes,No,No,
-"December 8, 2026",TDPOWERSYS,,Yes,No,No,Yes,
-"December 8, 2026",WOCKPHARMA,,Yes,Yes,No,No,
-"December 9, 2026",PARAS,LIQ,Yes,No,Yes,No,
-"December 9, 2026",SYRMA,LIQ,Yes,No,Yes,No,
-"December 9, 2026",BAJAJFINSV,,Yes,No,No,No,
-"December 9, 2026",CUPID,,Yes,No,No,No,
-"December 9, 2026",DELHIVERY,,Yes,No,No,No,
-"December 9, 2026",GROWW,,Yes,No,No,No,
-"December 9, 2026",HINDZINC,,Yes,No,No,No,
-"December 9, 2026",IDFCFIRSTBANK,,Yes,No,No,No,
-"December 9, 2026",M&M,,Yes,No,No,No,
-"December 9, 2026",PAYTM,,Yes,No,No,No,
-"December 9, 2026",PBFINTECH,LIQ,No,No,No,No,
-"December 9, 2026",PCJEWELLER,,Yes,No,No,No,
-"December 9, 2026",PINELABS,,Yes,No,No,No,
-"December 9, 2026",TDPOWERSYS,,Yes,No,No,No,
-"December 9, 2026",WOCKPHARMA,LIQ,No,No,No,No,
-"December 9, 2026",YESBANK,,Yes,No,No,No,
-"December 10, 2026",BAJAJFINSV,LIQ,Yes,No,Yes,No,
-"December 10, 2026",DELHIVERY,LIQ,Yes,No,Yes,No,
-"December 10, 2026",M&M,LIQ,Yes,No,Yes,No,
-"December 10, 2026",PAYTM,Indicator,Yes,No,Yes,No,
-"December 10, 2026",PINELABS,LIQ,Yes,No,Yes,No,
-"December 10, 2026",WOCKHARDT,LIQ,Yes,No,Yes,No,
-"December 10, 2026",CGCL,,Yes,Yes,No,No,
-"December 10, 2026",DIACABS,,Yes,Yes,No,No,
-"December 10, 2026",ETERNAL,,No,Yes,No,No,
-"December 10, 2026",KALYANKJIL,,Yes,Yes,No,No,
-"December 10, 2026",NAUKRI,,Yes,Yes,No,No,
-"December 10, 2026",OLAELEC,,Yes,Yes,No,No,
-"December 10, 2026",PWL,,Yes,Yes,No,No,
-"December 10, 2026",ZYDUSLIFE,,Yes,Yes,No,No,
-"December 10, 2026",CUPID,,Yes,No,No,Yes,
-"December 10, 2026",GORWW,,Yes,No,No,Yes,
-"December 10, 2026",HINDZINC,,Yes,No,No,Yes,
-"December 10, 2026",IDFCFIRSTB,,Yes,No,No,Yes,
-"December 10, 2026",PCJEWELLER,,Yes,No,No,Yes,
-"December 10, 2026",PBFINTECH,,Yes,No,No,Yes,
-"December 10, 2026",TDPOWERSYS,,Yes,No,No,Yes,
-"December 10, 2026",YESBANK,,Yes,No,No,Yes,
-"December 11, 2026",DIACABS,52 Week High,Yes,No,Yes,No,
-"December 11, 2026",HINDZINC,Indicator,Yes,No,Yes,No,
-"December 11, 2026",NAUKRI,LIQ,Yes,No,Yes,No,
-"December 11, 2026",PWL,LIQ,Yes,No,Yes,No,
-"December 11, 2026",TDPOWERSYS,Indicator,Yes,No,Yes,No,
-"December 11, 2026",ZYDUSLIFE,"52 Week High, ATR",Yes,No,Yes,No,
-"December 11, 2026",BAJAJFINSV,,Yes,Yes,No,No,
-"December 11, 2026",DELHIVERY,,Yes,Yes,No,No,
-"December 11, 2026",MEESHO,,Yes,Yes,No,No,
-"December 11, 2026",SWIGGY,,Yes,Yes,No,No,
-"December 11, 2026",CGCL,,Yes,No,No,Yes,
-"December 11, 2026",CUPID,52 Week High,No,No,No,Yes,
-"December 11, 2026",ETERNAL,52 Week High,No,No,No,Yes,
-"December 11, 2026",GROWW,,Yes,No,No,Yes,
-"December 11, 2026",IDFCFIRSTB,,Yes,No,No,Yes,
-"December 11, 2026",KALYANKJIL,,Yes,No,No,Yes,
-"December 11, 2026",OLAELEC,,Yes,No,No,Yes,
-"December 11, 2026",PCJEWELLER,,Yes,No,No,Yes,
-"December 11, 2026",POLICYBZR,,Yes,No,No,Yes,
-"December 11, 2026",YESBANK,,Yes,No,No,Yes,
+﻿Date,Company Name,Reason for Removal,Correct,Addition,Removal,Kept in Primary
+"December 7, 2026",GROWW,52 Week High,Yes,No,Yes,No
+"December 7, 2026",KFINTECH,LIQ,Yes,No,Yes,No
+"December 7, 2026",COFORGE,,Yes,No,No,Yes
+"December 7, 2026",CUPID,52 Week High,No,No,No,Yes
+"December 7, 2026",IDFCFIRSTB,,Yes,No,No,Yes
+"December 7, 2026",LLOYDSENGG,,Yes,No,No,Yes
+"December 7, 2026",MEESHO,,Yes,No,No,Yes
+"December 7, 2026",OLAELEC,,Yes,No,No,Yes
+"December 7, 2026",PAYTM,,Yes,No,No,Yes
+"December 7, 2026",PBFINTECH,,Yes,No,No,Yes
+"December 7, 2026",PCJEWELLER,,Yes,No,No,Yes
+"December 7, 2026",PINELABS,,Yes,No,No,Yes
+"December 7, 2026",TDPOWERSYS,,Yes,No,No,Yes
+"December 8, 2026",COFORGE,52 Week High,Yes,No,Yes,No
+"December 8, 2026",LLOYDSENGG,LIQ,Yes,No,Yes,No
+"December 8, 2026",MEESHO,52 Week High,Yes,No,Yes,No
+"December 8, 2026",OLAELEC,Indicator,Yes,No,Yes,No
+"December 8, 2026",PAYTM,Indicator,Yes,No,Yes,No
+"December 8, 2026",CUPID,52 Week High,No,No,No,Yes
+"December 8, 2026",DELHIVERY,,Yes,Yes,No,No
+"December 8, 2026",GROWW,,Yes,Yes,No,No
+"December 8, 2026",HINDZINC,,Yes,Yes,No,No
+"December 8, 2026",IDFCFIRSTB,,Yes,No,No,Yes
+"December 8, 2026",PARAS,,Yes,Yes,No,No
+"December 8, 2026",PCJEWELLER,,Yes,No,No,Yes
+"December 8, 2026",PINELABS,,Yes,No,No,Yes
+"December 8, 2026",POLICYBZR,LIQ,No,No,No,Yes
+"December 8, 2026",SYRMA,,Yes,Yes,No,No
+"December 8, 2026",TDPOWERSYS,,Yes,No,No,Yes
+"December 8, 2026",WOCKPHARMA,,Yes,Yes,No,No
+"December 9, 2026",PARAS,LIQ,Yes,No,Yes,No
+"December 9, 2026",SYRMA,LIQ,Yes,No,Yes,No
+"December 9, 2026",BAJAJFINSV,,Yes,No,No,No
+"December 9, 2026",CUPID,,Yes,No,No,No
+"December 9, 2026",DELHIVERY,,Yes,No,No,No
+"December 9, 2026",GROWW,,Yes,No,No,No
+"December 9, 2026",HINDZINC,,Yes,No,No,No
+"December 9, 2026",IDFCFIRSTBANK,,Yes,No,No,No
+"December 9, 2026",M&M,,Yes,No,No,No
+"December 9, 2026",PAYTM,,Yes,No,No,No
+"December 9, 2026",PBFINTECH,LIQ,No,No,No,No
+"December 9, 2026",PCJEWELLER,,Yes,No,No,No
+"December 9, 2026",PINELABS,,Yes,No,No,No
+"December 9, 2026",TDPOWERSYS,,Yes,No,No,No
+"December 9, 2026",WOCKPHARMA,LIQ,No,No,No,No
+"December 9, 2026",YESBANK,,Yes,No,No,No
+"December 10, 2026",BAJAJFINSV,LIQ,Yes,No,Yes,No
+"December 10, 2026",DELHIVERY,LIQ,Yes,No,Yes,No
+"December 10, 2026",M&M,LIQ,Yes,No,Yes,No
+"December 10, 2026",PAYTM,Indicator,Yes,No,Yes,No
+"December 10, 2026",PINELABS,LIQ,Yes,No,Yes,No
+"December 10, 2026",WOCKHARDT,LIQ,Yes,No,Yes,No
+"December 10, 2026",CGCL,,Yes,Yes,No,No
+"December 10, 2026",DIACABS,,Yes,Yes,No,No
+"December 10, 2026",ETERNAL,,No,Yes,No,No
+"December 10, 2026",KALYANKJIL,,Yes,Yes,No,No
+"December 10, 2026",NAUKRI,,Yes,Yes,No,No
+"December 10, 2026",OLAELEC,,Yes,Yes,No,No
+"December 10, 2026",PWL,,Yes,Yes,No,No
+"December 10, 2026",ZYDUSLIFE,,Yes,Yes,No,No
+"December 10, 2026",CUPID,,Yes,No,No,Yes
+"December 10, 2026",GORWW,,Yes,No,No,Yes
+"December 10, 2026",HINDZINC,,Yes,No,No,Yes
+"December 10, 2026",IDFCFIRSTB,,Yes,No,No,Yes
+"December 10, 2026",PCJEWELLER,,Yes,No,No,Yes
+"December 10, 2026",PBFINTECH,,Yes,No,No,Yes
+"December 10, 2026",TDPOWERSYS,,Yes,No,No,Yes
+"December 10, 2026",YESBANK,,Yes,No,No,Yes
+"December 11, 2026",DIACABS,52 Week High,Yes,No,Yes,No
+"December 11, 2026",HINDZINC,Indicator,Yes,No,Yes,No
+"December 11, 2026",NAUKRI,LIQ,Yes,No,Yes,No
+"December 11, 2026",PWL,LIQ,Yes,No,Yes,No
+"December 11, 2026",TDPOWERSYS,Indicator,Yes,No,Yes,No
+"December 11, 2026",ZYDUSLIFE,"52 Week High, ATR",Yes,No,Yes,No
+"December 11, 2026",BAJAJFINSV,,Yes,Yes,No,No
+"December 11, 2026",DELHIVERY,,Yes,Yes,No,No
+"December 11, 2026",MEESHO,,Yes,Yes,No,No
+"December 11, 2026",SWIGGY,,Yes,Yes,No,No
+"December 11, 2026",CGCL,,Yes,No,No,Yes
+"December 11, 2026",CUPID,52 Week High,No,No,No,Yes
+"December 11, 2026",ETERNAL,52 Week High,No,No,No,Yes
+"December 11, 2026",GROWW,,Yes,No,No,Yes
+"December 11, 2026",IDFCFIRSTB,,Yes,No,No,Yes
+"December 11, 2026",KALYANKJIL,,Yes,No,No,Yes
+"December 11, 2026",OLAELEC,,Yes,No,No,Yes
+"December 11, 2026",PCJEWELLER,,Yes,No,No,Yes
+"December 11, 2026",POLICYBZR,,Yes,No,No,Yes
+"December 11, 2026",YESBANK,,Yes,No,No,Yes
