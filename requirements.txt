@@ -1,0 +1,7 @@
+# The notebook installs what it needs in its first cell (Google Colab).
+pandas
+numpy
+nselib
+tradingview_ta
+websocket-client
+tvdatafeed-enhanced     # import name: tvDatafeed

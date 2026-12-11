@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+watchlist_refine_*.csv
+final_watchlists_*.csv
+watchlist_count_audit.*
+.DS_Store
