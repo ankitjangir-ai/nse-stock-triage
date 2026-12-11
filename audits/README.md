@@ -11,7 +11,6 @@ Each row is one decision the notebook made for one stock on one day, which I the
 | Kept in Primary | Stayed in Primary |
 | Reason for Removal / Reason | Filter I judged responsible when the decision was wrong or a removal happened (LIQ, 52 Week High, ATR, Indicator) |
 | Correct | Yes = I agree with the decision |
-| Property | Free-text note |
 
 | File | Version | Rows | Correct |
 |---|---|---|---|
